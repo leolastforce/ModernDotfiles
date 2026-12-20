@@ -32,6 +32,13 @@ convex bar geometry from [minflair](https://github.com/t4lentles5/minflair)
 (GPL-3.0). Both are GPL-3.0, so this is too. Files I wrote or modified carry an
 SPDX header where it matters.
 
-# Other
-Planning on adding app specific configs;
-- Zed
+# App configs and notes
+
+## Neovim
+under config/nvim, obviously;
+
+- AstroVim
+- Adapted to be used for unity (the game engine) development, based off https://github.com/walcht/neovim-unity
+- Uses minuet for ai ghost text / autocompletion
+- Transparent UI (so the terminal shows through)
+- Cappuchin themes (and modified to be peach colored)
