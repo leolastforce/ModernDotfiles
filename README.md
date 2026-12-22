@@ -32,13 +32,22 @@ convex bar geometry from [minflair](https://github.com/t4lentles5/minflair)
 (GPL-3.0). Both are GPL-3.0, so this is too. Files I wrote or modified carry an
 SPDX header where it matters.
 
-# App configs and notes
+# Notes and config
+
+## Pi agent
+Extensions:
+- chalice extensions ecosystem: github.com/leolastforce/Chalice _(note that I am the author of this!)_
+- **alternative one line install for previous point:** ```npx @leolastforce/chalice-cli install``` (installs all extensions in one cmd)
+- pi-slate: ```pi install npm:pi-slate```
+- ask-user-question: ```pi install npm:@juicesharp/rpiv-ask-user-question``` 
+
+See settings:
 
 ## Neovim
 under config/nvim, obviously;
 
 - AstroVim
-- Adapted to be used for unity (the game engine) development, based off https://github.com/walcht/neovim-unity
+- Adapted to be used for unity (the game engine) development, based off https://github.com/walcht/neovim-unity. You likely should remove this.
 - Uses minuet for ai ghost text / autocompletion
 - Transparent UI (so the terminal shows through)
 - Cappuchin themes (and modified to be peach colored)
