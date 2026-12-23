@@ -1,5 +1,5 @@
 <p align="center">
-# ★ **Modern Dotfiles** ★
+# ★ **Modern Dotfiles** ★ #
 </p>
 
 !!!!Hello again person!!!!
