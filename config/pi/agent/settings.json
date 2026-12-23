@@ -1,0 +1,53 @@
+{
+  "chalice": {
+    "headerBanner": "full",
+    "logoColor": "gradient",
+    "logoType": "square",
+    "memorySaving": true,
+    "statusLine": {
+      "defaultFooter": false,
+      "layout": "left",
+      "enabled": true,
+      "segments": {
+        "mode": true
+      }
+    },
+    "username": "CHANGE YOUR NAME HERE OR GO INSIDE PI and /changename",
+    "usernameEnabled": true,
+    "showResources": false
+  },
+  "defaultModel": "deepseek-v4.1-flash",
+  "defaultProvider": "opencode-go",
+  "hideThinkingBlock": false,
+  "lastChangelogVersion": "1.11.0",
+  "packages": [
+    "npm:@leolastforce/chalice-active-task",
+    "npm:@leolastforce/chalice-basics",
+    "npm:@leolastforce/chalice-code-index",
+    "npm:@leolastforce/chalice-conversation-history",
+    "npm:@leolastforce/chalice-hashline-edit",
+    "npm:@leolastforce/chalice-memory",
+    "npm:@leolastforce/chalice-model-selector",
+    "npm:@leolastforce/chalice-permission-modes",
+    "npm:@leolastforce/chalice-settings",
+    "npm:@leolastforce/chalice-subagents",
+    "npm:@leolastforce/chalice-test-methods",
+    "npm:@leolastforce/chalice-themes",
+    "npm:@leolastforce/chalice-undo-redo",
+    "npm:@leolastforce/chalice-web-search",
+    "npm:@leolastforce/chalice-output-digest",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@leolastforce/chalice-welcome-screen",
+    "npm:@leolastforce/chalice-status-line",
+    "npm:pi-slate"
+  ],
+  "radiusIntroShown": true,
+  "theme": "catppuccin-macchiato-rosewater",
+  "tuiMode": "fullscreen",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@pi-kaush/pi-welcome-screen\",\"scope\":\"user\"}": "0.1.13",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0",
+    "{\"source\":\"npm:@maxiaochao/pi-toolkit\",\"scope\":\"user\"}": "0.18.2",
+    "{\"source\":\"npm:pi-slate\",\"scope\":\"user\"}": "0.4.5"
+  }
+}

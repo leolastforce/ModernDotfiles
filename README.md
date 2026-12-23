@@ -26,7 +26,8 @@ Extensions:
 - pi-slate: ```pi install npm:pi-slate```
 - ask-user-question: ```pi install npm:@juicesharp/rpiv-ask-user-question``` 
 
-See settings:
+After you've got the extensions, check out config/pi/README.md
+> Essentially, just clone the settings.json and pi-slate.json for my extension configs.
 
 ## Neovim
 
