@@ -1,3 +1,7 @@
+<p align="center">
+# ★ **Modern Dotfiles** ★
+</p>
+
 !!!!Hello again person!!!!
 
 This is the repository for my main desktop setup, in quickshell, for hyprland. I'll let the pictures speak for themselves, so here:
