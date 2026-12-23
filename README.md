@@ -1,6 +1,5 @@
 !!!!Hello again person!!!!
 
-This is my repo just to keep track of configs for my arch ricing journey
 
 It uses end-4/hyprdots's work as a base so consider it as a fork, then, it uses the miniflair bar and merges a lot of the end-4 widgets and features, not much is original and if it is it's probably AI, I did not want to bother learning QML sorry.
 
@@ -24,14 +23,6 @@ I have not included most app specific configs which is what makes the rice pop o
 | <img alt="an image" src="./ReferenceImages/3.png" width="500"> | <img alt="an image" src="./ReferenceImages/4.png" width="500"> |
 | <img alt="an image" src="./ReferenceImages/6.png" width="500"> | |
 
-## Licence
-
-GPL-3.0. The shell configuration is derived from
-[end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) (GPL-3.0) and the
-convex bar geometry from [minflair](https://github.com/t4lentles5/minflair)
-(GPL-3.0). Both are GPL-3.0, so this is too. Files I wrote or modified carry an
-SPDX header where it matters.
-
 # Notes and config
 
 ## Pi agent
@@ -51,3 +42,11 @@ under config/nvim, obviously;
 - Uses minuet for ai ghost text / autocompletion
 - Transparent UI (so the terminal shows through)
 - Cappuchin themes (and modified to be peach colored)
+
+## Quickshell
+It uses end-4/hyprdots's work as a base so consider it as a fork, then, it uses the miniflair bar and merges a lot of the end-4 widgets and features, not much is original and if it is it's probably AI, I did not want to bother learning QML sorry.
+> Though, this has been my main day-2-day setup, and it is stable.
+
+https://www.reddit.com/r/QuickShell/comments/1xwj0ag/hyprland_minflair_230_convexisland_styles_with/ - This is the miniflair / bar / whatever source, here is the repo for direct access: https://github.com/t4lentles5/minflair
+
+and here is end-4's repo: https://github.com/end-4/dots-hyprland
