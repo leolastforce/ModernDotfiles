@@ -40,6 +40,7 @@ After you've got the extensions, check out config/pi/README.md
 - Uses minuet for ai ghost text / autocompletion
 - Transparent UI (so the terminal shows through)
 - Cappuchin themes (and modified to be peach colored)
+- USS/UXML language servers (unity_code_native + lemminx)
 
 ## Quickshell and overall rice
 It uses end-4/hyprdots's work as a base so consider it as a fork, then, it uses the miniflair bar and merges a lot of the end-4 widgets and features, not much is original and if it is it's probably AI, I did not want to bother learning QML sorry.
